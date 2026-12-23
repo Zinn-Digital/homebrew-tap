@@ -8,8 +8,6 @@ Homebrew formulae for [Zinn Digital](https://zinndigital.com) developer tools.
 brew install zinn-digital/tap/zinnector
 ```
 
-`zinn` works as a short alias: `brew install zinn-digital/tap/zinn`.
-
 Zinnector scaffolds a site, runs it locally with no Docker required, checks it against the
 slot you are about to deploy to, and pushes it. Docs: https://zinndigital.com/zinnector
 
