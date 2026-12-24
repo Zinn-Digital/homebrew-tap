@@ -3,18 +3,21 @@
 class Zinnector < Formula
   desc "Zinn Digital developer CLI: scaffold, run locally and deploy sites"
   homepage "https://zinndigital.com/zinnector"
-  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.8.tgz"
-  sha256 "3811a907c9b999ca8cc73b2e5811575364371cfb80873542cb95414eef4f80ab"
+  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.10.tgz"
+  sha256 "86531dd3960f1234afb66780af7647d773d66d5369ce70ef3af85c3ff534a403"
   license "MIT"
 
   depends_on "node"
 
   def install
     system "npm", "install", *std_npm_args
-    bin.install_symlink libexec.glob("bin/*")
+    bin.install_symlink libexec/"bin/zinnector"
+    bin.install_symlink libexec/"bin/zinn"
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/zinnector --version")
+    assert_match version.to_s, shell_output("#{bin}/zinn --version")
+    assert_match "dev", shell_output("#{bin}/zinn --help")
   end
 end
