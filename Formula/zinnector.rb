@@ -3,8 +3,8 @@
 class Zinnector < Formula
   desc "Zinn Digital developer CLI: scaffold, run locally and deploy sites"
   homepage "https://zinndigital.com/zinnector"
-  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.10.tgz"
-  sha256 "86531dd3960f1234afb66780af7647d773d66d5369ce70ef3af85c3ff534a403"
+  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.14.tgz"
+  sha256 "d8d1f426244f75abc46625232600bdf978eac78c22e1d54ea499abe37898ad3b"
   license "MIT"
 
   depends_on "node"
