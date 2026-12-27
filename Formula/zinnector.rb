@@ -3,8 +3,8 @@
 class Zinnector < Formula
   desc "Zinn Deploy CLI: ship AI-built apps before sign-up, run apps and sites locally"
   homepage "https://zinndigital.com/zinnector"
-  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.14.tgz"
-  sha256 "d8d1f426244f75abc46625232600bdf978eac78c22e1d54ea499abe37898ad3b"
+  url "https://registry.npmjs.org/zinnector/-/zinnector-0.1.16.tgz"
+  sha256 "62a7c734a9375adafe93ad1db91d11ce88eb7594e02e4c5e4a3042c49630b2cf"
   license "MIT"
 
   depends_on "node"
